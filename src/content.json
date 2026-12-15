@@ -1,0 +1,150 @@
+{
+  "profile": {
+    "name": "Mwima Edrine",
+    "initials": "ME",
+    "roles": ["Software Developer", "System Analyst", "Web Developer", "UI/UX Designer"],
+    "tagline": "I design, analyze, and build digital products end-to-end — from requirements and wireframes to production code.",
+    "location": "Taso, Northern Division, Mbarara City",
+    "email": "edrinealwin@gmail.com",
+    "phones": ["+256 768 233 701", "+256 743 034 372"],
+    "whatsapp": "256743034372",
+    "available": true
+  },
+  "socials": [
+    { "label": "GitHub", "href": "https://github.com/edrine25678", "icon": "github" },
+    { "label": "WhatsApp", "href": "https://wa.me/256743034372", "icon": "whatsapp" },
+    { "label": "Email", "href": "mailto:edrinealwin@gmail.com", "icon": "mail" }
+  ],
+  "stats": [
+    { "value": "1+", "label": "Years of experience" },
+    { "value": "7", "label": "Projects built" },
+    { "value": "10+", "label": "Happy clients" }
+  ],
+  "aboutParagraphs": [
+    "I'm a software engineering student at Mbarara University of Science and Technology (MUST) and a builder at heart. I enjoy owning a product from the first requirements conversation — diagrams, wireframes, and all — through to a working, deployed site.",
+    "Most of my hands-on work is full-stack web development with PHP and Laravel, grounded in proper system analysis: ER models, UML diagrams, and clear documentation before a line of code is written. On the design side, I work in Figma and care about interfaces that feel simple even when the system behind them isn't.",
+    "Along the way I've led and coordinated real client projects — a live footwear store, an agro-commodity export site, and a streaming platform for translated movies. I care about clean architecture, good documentation, and shipping software that actually works."
+  ],
+  "skillGroups": [
+    {
+      "icon": "code",
+      "title": "Software Development",
+      "description": "Building reliable, maintainable applications.",
+      "items": ["Laravel", "PHP", "JavaScript", "Python", "MySQL", "Git / CI-CD"]
+    },
+    {
+      "icon": "chart",
+      "title": "System Analysis",
+      "description": "Turning business needs into clear technical specs.",
+      "items": ["Requirements Engineering", "UML & BPMN", "ER Modeling", "SQL", "Agile / Scrum", "Documentation"]
+    },
+    {
+      "icon": "layout",
+      "title": "Web Development",
+      "description": "Shipping fast, accessible, responsive web apps.",
+      "items": ["HTML / CSS", "Blade", "Tailwind CSS", "REST APIs", "Responsive Design", "Deployment"]
+    },
+    {
+      "icon": "pen",
+      "title": "UI/UX Design",
+      "description": "Designing interfaces people actually enjoy using.",
+      "items": ["Figma", "Wireframing", "Prototyping", "Design Systems", "User Research", "Accessibility"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "VJFlix Uganda",
+      "category": "Full-Stack · In Progress",
+      "description": "A streaming platform for translated movies and series built with Laravel. I led development from architecture through UI design. Database integration is still pending.",
+      "tags": ["Laravel", "Blade", "PHP", "UI/UX"],
+      "icon": "code",
+      "image": "vjflix",
+      "accent": "from-violet-500/25 to-fuchsia-600/10",
+      "demoUrl": "https://vjflix-uganda.vercel.app",
+      "codeUrl": "https://github.com/edrine25678/vjflix-uganda"
+    },
+    {
+      "title": "Shoe Haven",
+      "category": "E-Commerce · Collaboration",
+      "description": "A live footwear store. I managed the project end-to-end — analysis, UI/UX design, development, and deployment.",
+      "tags": ["Project Management", "UI/UX", "Development", "Deployment"],
+      "icon": "layout",
+      "image": "shoe-haven",
+      "accent": "from-cyan-500/25 to-blue-600/10",
+      "demoUrl": "https://shoe-haven-l5ny.vercel.app"
+    },
+    {
+      "title": "BRX Agro Global",
+      "category": "Collaboration",
+      "description": "A Brazilian agro-commodity export site. I coordinated the project, designed the dynamic features, handled deployment, and ran the Google Merchant feeds.",
+      "tags": ["Coordination", "Deployment", "Google Merchant", "Web Features"],
+      "icon": "chart",
+      "image": "brx-agro",
+      "accent": "from-emerald-500/25 to-teal-600/10",
+      "demoUrl": "https://brxagroglobal-exports.online"
+    },
+    {
+      "title": "Executive Scents",
+      "category": "E-Commerce · Collaboration",
+      "description": "A fragrance store where I integrated the payment gateways and consulted on the UI/UX design.",
+      "tags": ["Payments", "UI/UX", "Integration"],
+      "icon": "pen",
+      "image": "executive-scents",
+      "accent": "from-fuchsia-500/25 to-pink-600/10",
+      "demoUrl": "https://executive-scents.vercel.app"
+    },
+    {
+      "title": "Soccer Play Live",
+      "category": "Full-Stack",
+      "description": "A live soccer streaming web app built with Laravel. I worked across the stack — backend features, frontend implementation, and the UI/UX design.",
+      "tags": ["Laravel", "Blade", "PHP", "UI/UX"],
+      "icon": "layout",
+      "accent": "from-teal-500/25 to-emerald-600/10",
+      "codeUrl": "https://github.com/edrine25678/soccer-play-live"
+    },
+    {
+      "title": "Internship Management System",
+      "category": "Team Project",
+      "description": "A web-based system for managing internships, built as a group assignment. I designed the coordinator module and integrated the team's modules into one application.",
+      "tags": ["System Design", "UI/UX", "Module Integration"],
+      "icon": "chart",
+      "image": "internship",
+      "accent": "from-amber-500/25 to-orange-600/10",
+      "demoUrl": "https://internishipmanager.vercel.app",
+      "codeUrl": "https://github.com/edrine25678/internship-mgt_sys"
+    },
+    {
+      "title": "Deadman's Switch",
+      "category": "Security Tool",
+      "description": "A local security tool that silently monitors typing rhythm. If someone else uses the machine, it enables Wi-Fi, triangulates the location, captures a screenshot, and sends everything to Telegram.",
+      "tags": ["Python", "Security", "Telegram API", "Automation"],
+      "icon": "shield",
+      "accent": "from-rose-500/25 to-red-600/10",
+      "codeUrl": "https://github.com/edrine25678/Deadman-s-switch"
+    }
+  ],
+  "experience": [
+    {
+      "period": "Present",
+      "role": "BSc Software Engineering",
+      "company": "Mbarara University of Science and Technology (MUST)",
+      "description": "Currently pursuing a Bachelor of Science in Software Engineering, building a foundation across software development, system analysis, and design.",
+      "tags": ["Software Engineering", "Systems Analysis", "UI/UX"]
+    },
+    {
+      "period": "8 Weeks · Internship",
+      "role": "IT Intern",
+      "company": "IT Department · MUST",
+      "description": "Completed an eight-week internship covering web design, networking, hardware troubleshooting, and day-to-day IT support activities.",
+      "tags": ["Web Design", "Networking", "Hardware", "IT Support"]
+    }
+  ],
+  "contact": {
+    "heading": "Let's build something great together.",
+    "blurb": "Have a project in mind, need a system analyzed, or want a designer-developer hybrid on your team? I'm currently open to freelance work and full-time opportunities."
+  },
+  "integrations": {
+    "web3formsKey": "",
+    "callmebotKey": ""
+  }
+}
