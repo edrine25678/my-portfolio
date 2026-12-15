@@ -3,7 +3,7 @@ import { useContent } from '../content-context'
 import { Icon } from './Icons'
 import { Reveal } from './Reveal'
 
-type Status = 'idle' | 'sending' | 'sent' | 'error'
+type Status = 'idle' | 'sending' | 'sent' | 'fallback' | 'error'
 
 export function Contact() {
   const { content } = useContent()
@@ -65,11 +65,13 @@ export function Contact() {
           setSentVia('email')
           setStatus('sent')
           form.reset()
-        } else {
-          setStatus('error')
+          return
         }
+        setStatus('fallback')
+        window.location.href = `mailto:${profile.email}?subject=${encodeURIComponent(`Portfolio contact from ${name}`)}&body=${encodeURIComponent(`${message}\n\n— ${name} (${email})`)}`
       } catch {
-        setStatus('error')
+        setStatus('fallback')
+        window.location.href = `mailto:${profile.email}?subject=${encodeURIComponent(`Portfolio contact from ${name}`)}&body=${encodeURIComponent(`${message}\n\n— ${name} (${email})`)}`
       }
       return
     }
@@ -225,6 +227,11 @@ export function Contact() {
               {status === 'sent' && (
                 <p role="status" className="mt-4 text-xs text-emerald-300">
                   Message sent via {sentVia}. Thank you!
+                </p>
+              )}
+              {status === 'fallback' && (
+                <p role="status" className="mt-4 text-xs text-amber-300">
+                  Email service is unavailable right now — opening your mail app instead.
                 </p>
               )}
               {status === 'error' && (
